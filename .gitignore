@@ -1,0 +1,12 @@
+# 防止误提交真实部署配置和密钥
+.env
+*.env
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 系统文件
+.DS_Store
+Thumbs.db
